@@ -8,7 +8,7 @@ Usually, when you spend money on behalf of the lab, you will need to contact the
 
 When you need something from the ULB website, you have to select French, as the English version of the site is not containing all the information. If you are not fluent in French, use a browser that can translate pages automatically.
 
-### Commuting and Access
+## Commuting and Access
 
 If you are paid by the ULB (PhD or Postdoc), you usually can be reimbursed for commuting costs. You can find the relevant information [here](https://portail.ulb.be/en/campus-life/home-work-campus-commuting-expenses).
 
@@ -16,7 +16,7 @@ If the FNRS employs you, you can find a lot of useful info [here](https://www.fr
 
 If you want to access the buildings D (our office) when it is closed (weekend and holidays), you need to request a badge. You can do so by sending an email to dispatching\@ulb.be from your ULB email address. More information about the badge can be found [here](https://portail.ulb.be/fr/emploi-et-carriere/debut-de-carriere/carte-d-appartenance).
 
-### Purchasing, Travel and General Information
+## Purchasing, Travel and General Information
 
 - Purchases: Go to Finances, achats et comptabilité → [Achats et magasin généraux](https://portail.ulb.be/servlet/com.jsbsoft.jtf.core.SG?EXT=core&PROC=SAISIE_LISTE_SOUS_RUBRIQUES_FRONT&ACTION=LISTER&PROFONDEUR=0&RH=1530796966466&RF=1530796966466&RUBRIQUE=1530796966466).
   - For items outside the catalogue, provide two alternatives for comparison.
@@ -29,15 +29,15 @@ If you want to access the buildings D (our office) when it is closed (weekend an
 - ULB communications: Regularly check the university mailing lists to avoid missing useful opportunities and announcements.
   - Intralettre and ReMind'R provide general university information.
 
-### ERC
+## ERC
 
 If your project is funded by the European Research Council (ERC), you may need to read the following information:
 
-#### Open Access
+### Open Access
 
 The publication of research funded by the ERC must be made open access. However, for hybrid journals (i.e., journals that offer both subscription and open access publishing), the ERC does not cover the costs of open access publishing. You must make your accepted version of the manuscript available in an open access repository.
 
-#### Administrative and Financial Guidelines
+### Administrative and Financial Guidelines
 
 - Keep all receipts and payment records for audit purposes. Put it in the folder named [Finance](https://universitelibrebruxelles-my.sharepoint.com/shared?id=%2Fpersonal%2Firene%5Fcogliati%5Fdezza%5Fulb%5Fbe%2FDocuments%2FResearch%20Projects%2FResearch%20Projects%2FERC%2FFinance&listurl=%2Fpersonal%2Firene%5Fcogliati%5Fdezza%5Fulb%5Fbe%2FDocuments&viewid=e07eb818%2D692a%2D4d14%2Dbd42%2D3b3ad2fd5917&share=cgrhsyByA7SURZ5C51LqdK%2D0EgUCMu9bP1CkjjOMhpABMTMASg) in the one drive.
 - Purchases and reimbursements:
