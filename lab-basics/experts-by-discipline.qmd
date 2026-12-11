@@ -1,0 +1,66 @@
+---
+title: "Experts by Discipline"
+format: html
+---
+
+# Experts by Discipline
+
+People we have read, met, or would like to talk to, grouped by topic. The list is not complete. If you come across someone useful, add them: name, institution, and a few words on what they work on.
+
+## Curiosity and information-seeking
+
+- Matthew Apps, University of Birmingham (effort and motivation)
+- Jacqueline Gottlieb, Columbia University (curiosity and attention)
+- Tali Sharot, UCL/MIT (how people use information, optimism bias)
+- George Loewenstein, Carnegie Mellon University (information-gap theory of curiosity)
+- Alireza Modirshanechi, Max Planck Institute for Biological Cybernetics (computational models of surprise and curiosity)
+- Russell Golman, Carnegie Mellon University
+- Valeria González, Reed College
+- Caroline Charpentier, University of Maryland
+- Robert Wilson, Georgia Institute of Technology (explore-exploit)
+- Kate Nussenbaum, Boston University (how exploration develops in children)
+- Haoxue Fan, Brown University
+- Dani Bassett, University of Pennsylvania (network neuroscience)
+- Francesco Poli, University of Cambridge
+- [Janet Metcalfe](mailto:jmetcalfe@psych.columbia.edu), Columbia University (metacognition)
+- [Markus Spitzer](https://www.psych.uni-halle.de/abteilungen/kognition/mitarbeitende/spitzer/), Martin-Luther Universität Halle
+- Simon Ciranka, Max Planck Institute for Human Development
+- Ellen O'Donoghue, Cardiff University
+
+### Information-seeking and mental health
+
+- Hayley Dorfman, Harvard University
+
+### Knowledge acquisition and epistemic philosophy
+
+- Mara Neijzen, [ORCID](https://orcid.org/0000-0003-4562-3984)
+
+## Decision-making
+
+### Reinforcement learning and behavioural economics
+
+- [Maël Lebreton](https://sites.google.com/site/maellebreton/home), Paris School of Economics (confidence and value-based choice)
+- Stefano Palminteri, Paris
+
+### Neural mechanisms and neuromodulation
+
+- Romain Ligneul, Lyon (controllability inference)
+- Dan Bang, Denmark
+- Miriam Klein-Flügge, University of Oxford
+
+### Computational psychiatry
+
+- Tricia Seow, Max Planck UCL
+
+## Misinformation and social media
+
+- [Jon Roozenbeek](https://www.psychol.cam.ac.uk/staff/dr-jon-roozenbeek), University of Cambridge (misinformation, prebunking)
+- Amy Orben, University of Cambridge (adolescents and social media)
+- Björn Lindström, University of Amsterdam
+
+## Climate communication and policy
+
+- Wändi Bruine de Bruin, University of Southern California, Sol Price School of Public Policy (risk communication)
+- [Rachit Dubey](https://rachit-dubey.github.io/), UCLA, Department of Communication
+- Ruth M. Krebs, Ghent University
+- Edward Maibach, George Mason University (climate communication)
