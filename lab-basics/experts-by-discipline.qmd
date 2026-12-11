@@ -11,6 +11,7 @@ format: html
 
 ## Curiosity and information-seeking
 
+- Matthew Apps, University of Birmingham (effort and motivation)
 - Jacqueline Gottlieb, Columbia University (curiosity and attention)
 - Tali Sharot, UCL/MIT (how people use information, optimism bias)
 - George Loewenstein, Carnegie Mellon University (information-gap theory of curiosity)
@@ -28,28 +29,26 @@ format: html
 - Simon Ciranka, Max Planck Institute for Human Development
 - Ellen O'Donoghue, Cardiff University
 
-### Information-seeking and mental health
+## Information-seeking and mental health
 
 - Hayley Dorfman, Harvard University
 
-### Knowledge acquisition and epistemic philosophy
+## Knowledge acquisition and epistemic philosophy
 
 - Mara Neijzen, [ORCID](https://orcid.org/0000-0003-4562-3984)
 
-## Decision-making
-
-### Reinforcement learning and behavioural economics
+## Reinforcement learning and behavioural economics
 
 - [Maël Lebreton](https://sites.google.com/site/maellebreton/home), Paris School of Economics (confidence and value-based choice)
 - Stefano Palminteri, Paris
 
-### Neural mechanisms and neuromodulation
+## Neural mechanisms and neuromodulation
 
 - Romain Ligneul, Lyon (controllability inference)
 - Dan Bang, Denmark
 - Miriam Klein-Flügge, University of Oxford
 
-### Computational psychiatry
+## Computational psychiatry
 
 - Tricia Seow, Max Planck UCL
 
