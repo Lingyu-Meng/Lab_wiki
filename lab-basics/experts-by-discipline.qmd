@@ -7,24 +7,23 @@ format: html
 
 ## Motivation
 
-- Matthew Apps, University of Birmingham (effort and motivation)
+- Matthew Apps, University of Birmingham
 
 ## Curiosity and information-seeking
 
-- Matthew Apps, University of Birmingham (effort and motivation)
-- Jacqueline Gottlieb, Columbia University (curiosity and attention)
-- Tali Sharot, UCL/MIT (how people use information, optimism bias)
-- George Loewenstein, Carnegie Mellon University (information-gap theory of curiosity)
-- Alireza Modirshanechi, Max Planck Institute for Biological Cybernetics (computational models of surprise and curiosity)
+- Jacqueline Gottlieb, Columbia University
+- Tali Sharot, UCL/MIT
+- George Loewenstein, Carnegie Mellon University
+- Alireza Modirshanechi, Max Planck Institute for Biological Cybernetics
 - Russell Golman, Carnegie Mellon University
 - Valeria González, Reed College
 - Caroline Charpentier, University of Maryland
-- Robert Wilson, Georgia Institute of Technology (explore-exploit)
-- Kate Nussenbaum, Boston University (how exploration develops in children)
+- Robert Wilson, Georgia Institute of Technology
+- Kate Nussenbaum, Boston University
 - Haoxue Fan, Brown University
-- Dani Bassett, University of Pennsylvania (network neuroscience)
+- Dani Bassett, University of Pennsylvania
 - Francesco Poli, University of Cambridge
-- [Janet Metcalfe](mailto:jmetcalfe@psych.columbia.edu), Columbia University (metacognition)
+- [Janet Metcalfe](mailto:jmetcalfe@psych.columbia.edu), Columbia University
 - [Markus Spitzer](https://www.psych.uni-halle.de/abteilungen/kognition/mitarbeitende/spitzer/), Martin-Luther Universität Halle
 - Simon Ciranka, Max Planck Institute for Human Development
 - Ellen O'Donoghue, Cardiff University
@@ -39,12 +38,12 @@ format: html
 
 ## Reinforcement learning and behavioural economics
 
-- [Maël Lebreton](https://sites.google.com/site/maellebreton/home), Paris School of Economics (confidence and value-based choice)
+- [Maël Lebreton](https://sites.google.com/site/maellebreton/home), Paris School of Economics
 - Stefano Palminteri, Paris
 
 ## Neural mechanisms and neuromodulation
 
-- Romain Ligneul, Lyon (controllability inference)
+- Romain Ligneul, Lyon
 - Dan Bang, Denmark
 - Miriam Klein-Flügge, University of Oxford
 
@@ -54,13 +53,13 @@ format: html
 
 ## Misinformation and social media
 
-- [Jon Roozenbeek](https://www.psychol.cam.ac.uk/staff/dr-jon-roozenbeek), University of Cambridge (misinformation, prebunking)
-- Amy Orben, University of Cambridge (adolescents and social media)
+- [Jon Roozenbeek](https://www.psychol.cam.ac.uk/staff/dr-jon-roozenbeek), University of Cambridge
+- Amy Orben, University of Cambridge
 - Björn Lindström, University of Amsterdam
 
 ## Climate communication and policy
 
-- Wändi Bruine de Bruin, University of Southern California, Sol Price School of Public Policy (risk communication)
+- Wändi Bruine de Bruin, University of Southern California, Sol Price School of Public Policy
 - [Rachit Dubey](https://rachit-dubey.github.io/), UCLA, Department of Communication
 - Ruth M. Krebs, Ghent University
-- Edward Maibach, George Mason University (climate communication)
+- Edward Maibach, George Mason University
