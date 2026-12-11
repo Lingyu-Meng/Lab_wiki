@@ -29,6 +29,7 @@ book:
         - lab-basics/open-science.qmd
         - lab-basics/data-flow.qmd
         - lab-basics/who-to-contact.qmd
+        - lab-basics/experts-by-discipline.qmd
         - lab-basics/meetings.qmd
         - lab-basics/administration.qmd
         - lab-basics/funding.qmd
